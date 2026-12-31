@@ -1,6 +1,6 @@
 # deinos89.github.io
 
-환이네 꿀템창고 &amp; 영상 속 추천템 모음 — 틱톡(@deinos88)·인스타그램(@mister___oh) 프로필 링크용 페이지입니다.
+유이른 데일리 &amp; 영상 속 추천템 모음 — 틱톡(@deinos88)·인스타그램(@mister___oh) 프로필 링크용 페이지입니다.
 
 - 페이지: https://deinos89.github.io/
 - 네이버 스마트스토어: https://smartstore.naver.com/deinos89
